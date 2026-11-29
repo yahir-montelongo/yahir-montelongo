@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hola, soy Yahir Montelongo 👋
 
-<!--
-**yahir-montelongo/yahir-montelongo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Ingeniero en Sistemas Computacionales | Desarrollador Full Stack Jr.**
+Egresado del Instituto Tecnológico de Ciudad Victoria (ITCV) · Ciudad Victoria, Tamaulipas, México
 
-Here are some ideas to get you started:
+Me gusta construir cosas que funcionen, aprender arreglando errores y compartir lo que voy haciendo.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Lo que uso
+
+- **Lenguajes:** C#, Python, JavaScript, PHP, SQL
+- **Web:** React, .NET
+- **Herramientas:** Git, GitHub
+- **Infraestructura:** redes y administración de servidores (experiencia de residencia profesional)
+
+## Lo que estoy aprendiendo
+
+- Proyectos de visión por computadora con Python, OpenCV y MediaPipe
+- Depuración: leer errores, probar, fallar y entender por qué
+
+## Proyectos
+
+- 🔹 **[ai-local-document-processor](https://github.com/yahir-montelongo/ai-local-document-processor)**: Herramienta en Python para leer y analizar documentos con un modelo de IA local, pensada para mantener la privacidad de la información.
+
+## Contacto
+
+- LinkedIn: [Yahir Montelongo](https://www.linkedin.com/in/yahir-montelongo-422645396/)
+- Correo: yahirmontelongo33@gmail.com
+
+---
+*Disponible para oportunidades como desarrollador jr. en Ciudad Victoria o remoto.*
