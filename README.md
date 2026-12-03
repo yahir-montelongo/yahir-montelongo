@@ -1,4 +1,4 @@
-# Hola, soy Yahir Montelongo 👋
+# Hola, soy Yahir Montelongo Fuente
 
 **Ingeniero en Sistemas Computacionales | Desarrollador Full Stack Jr.**
 Egresado del Instituto Tecnológico de Ciudad Victoria (ITCV) · Ciudad Victoria, Tamaulipas, México
@@ -24,7 +24,7 @@ Me gusta construir cosas que funcionen, aprender arreglando errores y compartir 
 ## Contacto
 
 - Portafolio: [yahir-montelongo.github.io](https://yahir-montelongo.github.io/)
-- LinkedIn: [Yahir Montelongo](www.linkedin.com/in/yahir-montelongo-fuente-422645396)
+- LinkedIn: [Yahir Montelongo Fuente](https://www.linkedin.com/in/yahir-montelongo-fuente-422645396/)
 - Correo: yahirmontelongo33@gmail.com
 
 ---
