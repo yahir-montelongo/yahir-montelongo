@@ -24,7 +24,7 @@ Me gusta construir cosas que funcionen, aprender arreglando errores y compartir 
 ## Contacto
 
 - Portafolio: [yahir-montelongo.github.io](https://yahir-montelongo.github.io/)
-- LinkedIn: [Yahir Montelongo](https://www.linkedin.com/in/yahir-montelongo-422645396/)
+- LinkedIn: [Yahir Montelongo](www.linkedin.com/in/yahir-montelongo-fuente-422645396)
 - Correo: yahirmontelongo33@gmail.com
 
 ---
